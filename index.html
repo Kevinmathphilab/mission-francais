@@ -260,7 +260,7 @@ table.tab{width:100%;border-collapse:collapse;background:var(--paper);border:1px
 </div></div>
 <div class="wrap" id="app"></div>
 
-<script src="donnees.js?v=18da240e75"></script>
+<script src="donnees.js?v=20f63304f7"></script>
 <script>
 "use strict";
 // ============================================================
@@ -914,6 +914,11 @@ function vueProgres() {
   };
 }
 
+// Lien du QR code des fiches : ?s=s01 → ouvre directement la séance
+(function () {
+  const s = new URLSearchParams(location.search).get("s");
+  if (s && seancePar(s) && !location.hash) history.replaceState(null, "", location.pathname + "#" + s);
+})();
 route();
 </script>
 </body>
