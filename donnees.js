@@ -247,6 +247,163 @@ window.SEANCES = [
    },
    {
     "titre": {
+     "fr": "Le verbe être",
+     "en": "To be"
+    },
+    "voix": "H",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "je suis",
+      "en": "I am",
+      "a": "audio/0195eff903f8f4.mp3",
+      "l": "audio/b616569a147d4d.mp3"
+     },
+     {
+      "fr": "tu es",
+      "en": "you are (one friend)",
+      "a": "audio/544d63bc5fe2a9.mp3",
+      "l": "audio/a1b7383e61a2cb.mp3"
+     },
+     {
+      "fr": "il est · elle est",
+      "dire": "il est, elle est",
+      "en": "he is · she is",
+      "a": "audio/9d67983ce4d525.mp3",
+      "l": "audio/cb6e3ea46041a4.mp3"
+     },
+     {
+      "fr": "nous sommes",
+      "en": "we are",
+      "a": "audio/4d9ecf24e2ce41.mp3",
+      "l": "audio/c4d1716f9975e3.mp3"
+     },
+     {
+      "fr": "vous êtes",
+      "en": "you are (several people, or polite)",
+      "a": "audio/182e76427136bb.mp3",
+      "l": "audio/bb11ef5757de3a.mp3"
+     },
+     {
+      "fr": "ils sont · elles sont",
+      "dire": "ils sont, elles sont",
+      "en": "they are",
+      "a": "audio/9112a491db0346.mp3",
+      "l": "audio/5a063d4e3cbe47.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le verbe avoir",
+     "en": "To have"
+    },
+    "voix": "H",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "j'ai",
+      "en": "I have",
+      "a": "audio/b498722dbf75e2.mp3",
+      "l": "audio/dd04fa4a112190.mp3"
+     },
+     {
+      "fr": "tu as",
+      "en": "you have (one friend)",
+      "a": "audio/f89f59b5fd000b.mp3",
+      "l": "audio/6d0848afc2d289.mp3"
+     },
+     {
+      "fr": "il a · elle a",
+      "dire": "il a, elle a",
+      "en": "he has · she has",
+      "a": "audio/4578abd0d1e41d.mp3",
+      "l": "audio/794e4a241adfd4.mp3"
+     },
+     {
+      "fr": "nous avons",
+      "en": "we have",
+      "a": "audio/e571ce7ff1fc1c.mp3",
+      "l": "audio/33290257eeb62d.mp3"
+     },
+     {
+      "fr": "vous avez",
+      "en": "you have (several people, or polite)",
+      "a": "audio/dcec7c2ec4f290.mp3",
+      "l": "audio/4a5b331cefd7f0.mp3"
+     },
+     {
+      "fr": "ils ont · elles ont",
+      "dire": "ils ont, elles ont",
+      "en": "they have",
+      "a": "audio/d53a31f06eecca.mp3",
+      "l": "audio/025726b3680e82.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Piège : avoir, pas être !",
+     "en": "Trap: avoir, not être!"
+    },
+    "note": {
+     "fr": "En anglais, on dit « I am 12 ». En français, on dit « j'ai 12 ans » — jamais « je suis 12 ans ». Pareil pour faim, soif, chaud, froid, peur.",
+     "en": "In English you say “I am 12”. In French you say “j'ai 12 ans” — never “je suis 12 ans”. Same for hungry, thirsty, hot, cold, scared."
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Ma sœur a quatorze ans.",
+      "en": "My sister is fourteen.",
+      "a": "audio/cb330c009ac825.mp3",
+      "l": "audio/1a7514fb20961b.mp3"
+     },
+     {
+      "fr": "J'ai faim !",
+      "en": "I'm hungry!",
+      "a": "audio/3125b2de416bb6.mp3",
+      "l": "audio/03cd7179c2d029.mp3"
+     },
+     {
+      "fr": "Tu as soif ?",
+      "en": "Are you thirsty?",
+      "a": "audio/faebd03d8ad357.mp3",
+      "l": "audio/498cd43c29022d.mp3"
+     },
+     {
+      "fr": "J'ai très chaud.",
+      "en": "I'm very hot.",
+      "a": "audio/625aff94d7588b.mp3",
+      "l": "audio/c8793b9c5568d9.mp3"
+     },
+     {
+      "fr": "Nous avons froid.",
+      "en": "We are cold.",
+      "a": "audio/09a1156d890335.mp3",
+      "l": "audio/8009c0f5eb18bf.mp3"
+     },
+     {
+      "fr": "Il a peur des chiens.",
+      "en": "He's scared of dogs.",
+      "a": "audio/d436479da70e1b.mp3",
+      "l": "audio/77728897f89803.mp3"
+     },
+     {
+      "fr": "Je suis chinois et j'ai douze ans.",
+      "en": "I'm Chinese and I'm twelve.",
+      "a": "audio/8c1b2430df9a44.mp3",
+      "l": "audio/d20f40bdbbfc67.mp3"
+     },
+     {
+      "fr": "Vous êtes français ?",
+      "en": "Are you French?",
+      "a": "audio/9a6af0a03e8833.mp3",
+      "l": "audio/8891516ae7a9cc.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
      "fr": "Les petits mots pour faire des phrases longues",
      "en": "Linking words"
     },
@@ -362,14 +519,34 @@ window.SEANCES = [
   ],
   "defis": [
    {
+    "pour": {
+     "fr": "Pour vendredi",
+     "en": "By Friday"
+    },
     "fr": "Apprends le kit de survie par cœur.",
     "en": "Learn the survival kit by heart."
    },
    {
+    "pour": {
+     "fr": "Pour vendredi",
+     "en": "By Friday"
+    },
+    "fr": "Fais au moins trois exercices dans l'appli.",
+    "en": "Do at least three exercises in the app."
+   },
+   {
+    "pour": {
+     "fr": "Pour mardi",
+     "en": "By Tuesday"
+    },
     "fr": "Pose trois questions en français à ta mère : elle apprend le français, elle aussi !",
     "en": "Ask your mum three questions in French — she's learning French too!"
    },
    {
+    "pour": {
+     "fr": "Pour mardi",
+     "en": "By Tuesday"
+    },
     "fr": "Envoie à ton professeur un message vocal de 30 secondes : présente-toi.",
     "en": "Send your teacher a 30-second voice message: introduce yourself."
    }

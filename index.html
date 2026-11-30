@@ -143,6 +143,7 @@ h2 .en{font-weight:500;font-size:.9rem}
 .defi.fait .fr{text-decoration:line-through;color:var(--ink-3)}
 .defi .fr{font-weight:600}
 .defi .en{display:block;font-size:.88rem}
+.defi .pour{display:block;color:var(--accent);font-weight:700;font-size:.74rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:1px}
 .defi .xp{margin-left:auto;color:var(--jade);font-weight:700;font-size:.82rem;white-space:nowrap}
 
 /* ---------- exercices ---------- */
@@ -260,7 +261,7 @@ table.tab{width:100%;border-collapse:collapse;background:var(--paper);border:1px
 </div></div>
 <div class="wrap" id="app"></div>
 
-<script src="donnees.js?v=20f63304f7"></script>
+<script src="donnees.js?v=4e90060a46"></script>
 <script>
 "use strict";
 // ============================================================
@@ -587,7 +588,7 @@ function vueSeance(s) {
     o += `<h2><span class="t">Mes défis de la semaine</span><span class="en">This week's challenges</span></h2>
       <div class="list">${df.map(x => `<button class="defi ${P.defis[x.cle] ? "fait" : ""}" data-defi="${x.cle}">
         <span class="cb">${P.defis[x.cle] ? ICON.check : ""}</span>
-        <span><span class="fr">${T(x.d.fr)}</span><span class="en">${E(x.d.en)}</span></span>
+        <span>${x.d.pour ? `<span class="pour">${T(x.d.pour.fr)} · <i>${E(x.d.pour.en)}</i></span>` : ""}<span class="fr">${T(x.d.fr)}</span><span class="en">${E(x.d.en)}</span></span>
         <span class="xp">+25 XP</span></button>`).join("")}</div>
       <p class="sub" style="margin-top:8px">Coche un défi quand tu l'as vraiment fait. <span class="en">Tick a challenge only when you've really done it.</span></p>`;
   }
