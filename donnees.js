@@ -551,5 +551,488 @@ window.SEANCES = [
     "en": "Send your teacher a 30-second voice message: introduce yourself."
    }
   ]
+ },
+ {
+  "id": "s02",
+  "numero": 2,
+  "titre": {
+   "fr": "Mes passions",
+   "en": "My hobbies"
+  },
+  "resume": {
+   "fr": "Parler de ce que tu aimes faire : le dessin, les échecs, le sport, les jeux vidéo, les mangas… et les phrases pour le repas.",
+   "en": "Talk about what you like doing — drawing, chess, sport, video games, manga… and phrases for lunch."
+  },
+  "objectifs": [
+   {
+    "fr": "Dire ce que tu aimes faire, et à quelle fréquence.",
+    "en": "Say what you like doing, and how often."
+   },
+   {
+    "fr": "Utiliser les verbes en -er : je joue, je dessine, je regarde…",
+    "en": "Use -er verbs: je joue, je dessine, je regarde…"
+   },
+   {
+    "fr": "Poser des questions sur les passions de quelqu'un.",
+    "en": "Ask someone about their hobbies."
+   },
+   {
+    "fr": "Parler un peu français pendant le repas.",
+    "en": "Speak a little French at lunch."
+   }
+  ],
+  "groupes": [
+   {
+    "titre": {
+     "fr": "Mes passions",
+     "en": "My hobbies"
+    },
+    "note": {
+     "fr": "Des modèles : change les mots pour parler de toi !",
+     "en": "These are models: change the words to talk about yourself!"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "J'adore dessiner.",
+      "en": "I love drawing.",
+      "a": "audio/4e5d3a4ab9d450.mp3",
+      "l": "audio/fbea5c4ff7cddf.mp3"
+     },
+     {
+      "fr": "Je dessine des personnages de manga.",
+      "en": "I draw manga characters.",
+      "a": "audio/af2374900d0ae9.mp3",
+      "l": "audio/700c6ac25cd35a.mp3"
+     },
+     {
+      "fr": "Je joue aux échecs sur mon téléphone.",
+      "en": "I play chess on my phone.",
+      "a": "audio/0c0de5b841561d.mp3",
+      "l": "audio/d3f14c3755d3f3.mp3"
+     },
+     {
+      "fr": "Je joue au foot avec mes amis.",
+      "en": "I play football with my friends.",
+      "a": "audio/ac90264b802298.mp3",
+      "l": "audio/af657f07f13e17.mp3"
+     },
+     {
+      "fr": "Je joue aux jeux vidéo le week-end.",
+      "en": "I play video games at the weekend.",
+      "a": "audio/965916855753a1.mp3",
+      "l": "audio/1f2a184c6683d6.mp3"
+     },
+     {
+      "fr": "Je regarde des animés tous les soirs.",
+      "en": "I watch anime every evening.",
+      "a": "audio/874300414643e5.mp3",
+      "l": "audio/47c1c084ffc535.mp3"
+     },
+     {
+      "fr": "Je lis des mangas.",
+      "en": "I read manga.",
+      "a": "audio/74b98df5c55c11.mp3",
+      "l": "audio/4048333a619916.mp3"
+     },
+     {
+      "fr": "Je fais du sport trois fois par semaine.",
+      "en": "I do sport three times a week.",
+      "a": "audio/bd50f0f17ffcfe.mp3",
+      "l": "audio/7c9cb8d664c948.mp3"
+     },
+     {
+      "fr": "Je n'aime pas beaucoup le basket.",
+      "en": "I don't really like basketball.",
+      "a": "audio/9ea884d5348e27.mp3",
+      "l": "audio/0d028123225e8e.mp3"
+     },
+     {
+      "fr": "Je préfère les échecs parce que c'est intelligent.",
+      "en": "I prefer chess because it's clever.",
+      "a": "audio/9635fe766675c8.mp3",
+      "l": "audio/57a3b34b77ccee.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Questions sur les passions",
+     "en": "Asking about hobbies"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Tu aimes le sport ?",
+      "en": "Do you like sport?",
+      "a": "audio/25e40667b665f7.mp3",
+      "l": "audio/a71344e9320d22.mp3"
+     },
+     {
+      "fr": "Tu joues aux échecs ?",
+      "en": "Do you play chess?",
+      "a": "audio/0138ed55206b7c.mp3",
+      "l": "audio/503fc4c5e98d23.mp3"
+     },
+     {
+      "fr": "Tu joues à quel jeu vidéo ?",
+      "en": "Which video game do you play?",
+      "a": "audio/f2eaaa579d08eb.mp3",
+      "l": "audio/e13a66cec852f3.mp3"
+     },
+     {
+      "fr": "Tu dessines souvent ?",
+      "en": "Do you draw often?",
+      "a": "audio/fe79b787b87de6.mp3",
+      "l": "audio/9a96cda1863c8a.mp3"
+     },
+     {
+      "fr": "Quel est ton manga préféré ?",
+      "en": "What's your favourite manga?",
+      "a": "audio/d77629f46e9efc.mp3",
+      "l": "audio/abcd20784b0ab0.mp3"
+     },
+     {
+      "fr": "Tu préfères le foot ou le basket ?",
+      "en": "Do you prefer football or basketball?",
+      "a": "audio/0d2985bbbc274f.mp3",
+      "l": "audio/8829b67aa86c16.mp3"
+     },
+     {
+      "fr": "Tu regardes des séries ?",
+      "en": "Do you watch series?",
+      "a": "audio/99376bd2146d55.mp3",
+      "l": "audio/2b0ac5e047d5b0.mp3"
+     },
+     {
+      "fr": "Qu'est-ce que tu fais le samedi ?",
+      "en": "What do you do on Saturdays?",
+      "a": "audio/e466d1e6fd76c6.mp3",
+      "l": "audio/499fb72dd3f613.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le verbe jouer",
+     "en": "To play"
+    },
+    "note": {
+     "fr": "Je joue, tu joues, il joue, ils jouent : c'est le même son ! Les verbes en -er marchent tous comme ça : aimer, adorer, dessiner, regarder, écouter.",
+     "en": "Je joue, tu joues, il joue, ils jouent all sound the same! All -er verbs work like this: aimer, adorer, dessiner, regarder, écouter."
+    },
+    "voix": "H",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "je joue",
+      "en": "I play",
+      "a": "audio/24a79106936921.mp3",
+      "l": "audio/25603bbf6e9127.mp3"
+     },
+     {
+      "fr": "tu joues",
+      "en": "you play (one friend)",
+      "a": "audio/40e485e3e37b0b.mp3",
+      "l": "audio/cc3f25220832c1.mp3"
+     },
+     {
+      "fr": "il joue · elle joue",
+      "dire": "il joue, elle joue",
+      "en": "he plays · she plays",
+      "a": "audio/c3990a4d30c9ae.mp3",
+      "l": "audio/890a80278dcaa3.mp3"
+     },
+     {
+      "fr": "nous jouons",
+      "en": "we play",
+      "a": "audio/45eb23d110094e.mp3",
+      "l": "audio/bad68a33d09a49.mp3"
+     },
+     {
+      "fr": "vous jouez",
+      "en": "you play (several people, or polite)",
+      "a": "audio/2df128d7db6e30.mp3",
+      "l": "audio/030524da945e61.mp3"
+     },
+     {
+      "fr": "ils jouent · elles jouent",
+      "dire": "ils jouent, elles jouent",
+      "en": "they play",
+      "a": "audio/b444f3fd9a9f3d.mp3",
+      "l": "audio/d2031da62d6157.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Souvent ou jamais ?",
+     "en": "How often?"
+    },
+    "voix": "F",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "tous les jours",
+      "en": "every day",
+      "a": "audio/9184e99b2db9df.mp3",
+      "l": "audio/c3b0f3a6d0ea4b.mp3"
+     },
+     {
+      "fr": "souvent",
+      "en": "often",
+      "a": "audio/b9dcb8b306de41.mp3",
+      "l": "audio/e2076b5d80af24.mp3"
+     },
+     {
+      "fr": "parfois",
+      "en": "sometimes",
+      "a": "audio/967b31a704a36e.mp3",
+      "l": "audio/a1cf90577c76bf.mp3"
+     },
+     {
+      "fr": "le week-end",
+      "en": "at the weekend",
+      "a": "audio/a61ff7604bd2bc.mp3",
+      "l": "audio/2f2a1ea41219c2.mp3"
+     },
+     {
+      "fr": "ne… jamais",
+      "dire": "je ne joue jamais",
+      "en": "never",
+      "a": "audio/e2d61b59dba197.mp3",
+      "l": "audio/fbb97cb9290f20.mp3"
+     },
+     {
+      "fr": "avec mes amis",
+      "en": "with my friends",
+      "a": "audio/12e23406a61cf8.mp3",
+      "l": "audio/9fefa2b522324d.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Aux échecs",
+     "en": "Chess"
+    },
+    "voix": "H",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "le roi",
+      "en": "the king",
+      "a": "audio/3e5e188fe1b246.mp3",
+      "l": "audio/5ff7028d66b639.mp3"
+     },
+     {
+      "fr": "la dame",
+      "en": "the queen",
+      "a": "audio/8ea38fa749edff.mp3",
+      "l": "audio/9514c97baa37d6.mp3"
+     },
+     {
+      "fr": "le fou",
+      "en": "the bishop",
+      "a": "audio/6b77b4d539cf16.mp3",
+      "l": "audio/10a74526628332.mp3"
+     },
+     {
+      "fr": "le cavalier",
+      "en": "the knight",
+      "a": "audio/112fa6af7cfab5.mp3",
+      "l": "audio/fd9052dcb286b0.mp3"
+     },
+     {
+      "fr": "la tour",
+      "en": "the rook",
+      "a": "audio/7c17129ff850c3.mp3",
+      "l": "audio/cfbbb7b145c2a3.mp3"
+     },
+     {
+      "fr": "le pion",
+      "en": "the pawn",
+      "a": "audio/8b4089734402d3.mp3",
+      "l": "audio/747666107a840d.mp3"
+     },
+     {
+      "fr": "Échec !",
+      "en": "Check!",
+      "a": "audio/4b33d0dc359998.mp3",
+      "l": "audio/bafa67f80ec71e.mp3"
+     },
+     {
+      "fr": "Échec et mat !",
+      "en": "Checkmate!",
+      "a": "audio/ad84ccd05b1489.mp3",
+      "l": "audio/8e4550d5510b02.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le français à table",
+     "en": "French at lunch"
+    },
+    "note": {
+     "fr": "Pour le repas du samedi, à la maison ou au restaurant.",
+     "en": "For Saturday lunch, at home or at a restaurant."
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "J'ai faim !",
+      "en": "I'm hungry!",
+      "a": "audio/3125b2de416bb6.mp3",
+      "l": "audio/03cd7179c2d029.mp3"
+     },
+     {
+      "fr": "On mange quoi ?",
+      "en": "What are we eating?",
+      "a": "audio/80a2514ce7af24.mp3",
+      "l": "audio/73383383d27107.mp3"
+     },
+     {
+      "fr": "Tu coupes les tomates ?",
+      "en": "Can you cut the tomatoes?",
+      "a": "audio/2843af5867cb12.mp3",
+      "l": "audio/fe2b552508c509.mp3"
+     },
+     {
+      "fr": "J'ajoute un peu de sel.",
+      "en": "I'm adding a little salt.",
+      "a": "audio/06837bfc03ea1c.mp3",
+      "l": "audio/6d10306565735c.mp3"
+     },
+     {
+      "fr": "C'est prêt !",
+      "en": "It's ready!",
+      "a": "audio/0378f17d746db8.mp3",
+      "l": "audio/17db1d3a06b401.mp3"
+     },
+     {
+      "fr": "Bon appétit !",
+      "en": "Enjoy your meal!",
+      "a": "audio/4586cc83fd1b81.mp3",
+      "l": "audio/74d9f5289187c4.mp3"
+     },
+     {
+      "fr": "C'est délicieux !",
+      "en": "It's delicious!",
+      "a": "audio/49db8eb9e5422d.mp3",
+      "l": "audio/954566b5d10919.mp3"
+     },
+     {
+      "fr": "Tu peux me passer l'eau, s'il te plaît ?",
+      "en": "Can you pass me the water, please?",
+      "a": "audio/b51724fb493537.mp3",
+      "l": "audio/2a6ae5cc0167f3.mp3"
+     },
+     {
+      "fr": "Je voudrais une pizza, s'il vous plaît.",
+      "en": "I'd like a pizza, please.",
+      "a": "audio/1cbc35ac883c12.mp3",
+      "l": "audio/52a2628406d287.mp3"
+     },
+     {
+      "fr": "L'addition, s'il vous plaît.",
+      "en": "The bill, please.",
+      "a": "audio/2f9f618495ed8f.mp3",
+      "l": "audio/7c81f94242ac18.mp3"
+     }
+    ]
+   }
+  ],
+  "prononciation": [
+   {
+    "son": "-er = é",
+    "conseil": {
+     "fr": "La fin -er des verbes se prononce comme « é ». On n'entend pas le r.",
+     "en": "The -er ending sounds like “é”. You don't hear the r."
+    },
+    "fr": "J'aime dessiner et regarder des animés.",
+    "en": "I like drawing and watching anime.",
+    "a": "audio/22c9717d0bdac6.mp3",
+    "l": "audio/20f7b2c21be597.mp3"
+   },
+   {
+    "son": "fins muettes",
+    "conseil": {
+     "fr": "joue, joues, jouent : le -e, le -es et le -ent ne se prononcent pas.",
+     "en": "joue, joues, jouent: the -e, -es and -ent endings are silent."
+    },
+    "fr": "Je joue, tu joues, ils jouent : c'est pareil !",
+    "en": "I play, you play, they play: it's the same!",
+    "a": "audio/c13d91af6be428.mp3",
+    "l": "audio/10f435d3c0a221.mp3"
+   },
+   {
+    "son": "j / ch",
+    "conseil": {
+     "fr": "j comme le s de « pleasure ». ch comme « sh » en anglais.",
+     "en": "j like the s in “pleasure”. ch like English “sh”."
+    },
+    "fr": "Je joue aux échecs avec mon chat.",
+    "en": "I play chess with my cat.",
+    "a": "audio/d388c53d241a2a.mp3",
+    "l": "audio/a08f10d2e07f0f.mp3"
+   },
+   {
+    "son": "ou",
+    "conseil": {
+     "fr": "« foot » se dit [fout] en français.",
+     "en": "In French, “foot” rhymes with “boot”: [fut]."
+    },
+    "fr": "Tu joues au foot tous les jours ?",
+    "en": "Do you play football every day?",
+    "a": "audio/045f558c3ef522.mp3",
+    "l": "audio/5b9888456ccc65.mp3"
+   },
+   {
+    "son": "on / an / in",
+    "conseil": {
+     "fr": "Le son passe par le nez. On ne prononce pas le n.",
+     "en": "The sound goes through your nose. Don't pronounce the n."
+    },
+    "fr": "Mon cousin dessine un grand dragon.",
+    "en": "My cousin draws a big dragon.",
+    "a": "audio/f534127d3751e4.mp3",
+    "l": "audio/79aefc09483424.mp3"
+   }
+  ],
+  "defis": [
+   {
+    "pour": {
+     "fr": "Cette semaine",
+     "en": "This week"
+    },
+    "fr": "Fais les exercices de la séance 2 dans l'appli, au moins trois jours.",
+    "en": "Do the lesson 2 exercises in the app on at least three days."
+   },
+   {
+    "pour": {
+     "fr": "Cette semaine",
+     "en": "This week"
+    },
+    "fr": "Montre ta carte de joueur à ta mère et présente-la en français.",
+    "en": "Show your player card to your mum and present it in French."
+   },
+   {
+    "pour": {
+     "fr": "Cette semaine",
+     "en": "This week"
+    },
+    "fr": "Envoie-moi un vocal de 30 secondes : tes trois passions, et pourquoi.",
+    "en": "Send me a 30-second voice message: your three hobbies, and why."
+   },
+   {
+    "pour": {
+     "fr": "Bonus",
+     "en": "Bonus"
+    },
+    "fr": "Joue une partie d'échecs et dis les pièces en français.",
+    "en": "Play a game of chess and say the pieces in French."
+   }
+  ]
  }
 ];
