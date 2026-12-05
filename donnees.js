@@ -556,258 +556,313 @@ window.SEANCES = [
   "id": "s02",
   "numero": 2,
   "titre": {
-   "fr": "Mes passions",
-   "en": "My hobbies"
+   "fr": "Mes passions, mes héros",
+   "en": "My hobbies, my heroes"
   },
   "resume": {
-   "fr": "Parler de ce que tu aimes faire : le dessin, les échecs, le sport, les jeux vidéo, les mangas… et les phrases pour le repas.",
-   "en": "Talk about what you like doing — drawing, chess, sport, video games, manga… and phrases for lunch."
+   "fr": "Expliquer ton jeu préféré, parler des échecs, décrire un personnage et jouer à « Qui est-ce ? ».",
+   "en": "Explain your favourite game, talk about chess, describe a character and play “Guess who?”."
   },
   "objectifs": [
    {
-    "fr": "Dire ce que tu aimes faire, et à quelle fréquence.",
-    "en": "Say what you like doing, and how often."
+    "fr": "Raconter ta semaine avec quelques phrases toutes faites.",
+    "en": "Talk about your week with a few ready-made phrases."
    },
    {
-    "fr": "Utiliser les verbes en -er : je joue, je dessine, je regarde…",
-    "en": "Use -er verbs: je joue, je dessine, je regarde…"
+    "fr": "Utiliser jouer et faire : je joue au foot, je fais du vélo.",
+    "en": "Use jouer and faire: je joue au foot, je fais du vélo."
    },
    {
-    "fr": "Poser des questions sur les passions de quelqu'un.",
-    "en": "Ask someone about their hobbies."
+    "fr": "Expliquer un jeu : le but, les règles, ton personnage.",
+    "en": "Explain a game: the goal, the rules, your character."
    },
    {
-    "fr": "Parler un peu français pendant le repas.",
-    "en": "Speak a little French at lunch."
+    "fr": "Décrire une personne : il est grand, il a les cheveux noirs, il porte une casquette.",
+    "en": "Describe a person: he's tall, he has black hair, he wears a cap."
+   },
+   {
+    "fr": "Poser des questions et répondre à « Qui est-ce ? ».",
+    "en": "Ask and answer questions in “Guess who?”."
    }
   ],
   "groupes": [
    {
     "titre": {
-     "fr": "Mes passions",
+     "fr": "Raconter ma semaine",
+     "en": "Talking about my week"
+    },
+    "note": {
+     "fr": "Des phrases toutes faites pour le début du cours : « Quoi de neuf ? »",
+     "en": "Ready-made phrases for the start of the lesson: “What's new?”"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "Cette semaine, j'ai joué aux échecs.",
+      "en": "This week, I played chess.",
+      "a": "audio/70191e47834e9d.mp3",
+      "l": "audio/c0e9e7578b25be.mp3"
+     },
+     {
+      "fr": "J'ai regardé un film avec ma mère.",
+      "en": "I watched a film with my mum.",
+      "a": "audio/991a01b05a9d12.mp3",
+      "l": "audio/cb5b55eb0fedda.mp3"
+     },
+     {
+      "fr": "J'ai dessiné un dragon.",
+      "en": "I drew a dragon.",
+      "a": "audio/0b99b4ca5eedb3.mp3",
+      "l": "audio/f25166d9709a19.mp3"
+     },
+     {
+      "fr": "Je suis allé au parc avec mes amis.",
+      "en": "I went to the park with my friends.",
+      "a": "audio/b617f6e7a0f785.mp3",
+      "l": "audio/fbae7e83cb5b57.mp3"
+     },
+     {
+      "fr": "J'ai mangé au restaurant.",
+      "en": "I ate at a restaurant.",
+      "a": "audio/cb64ba71f699e4.mp3",
+      "l": "audio/b2d0b975b6f227.mp3"
+     },
+     {
+      "fr": "J'ai fait mes devoirs.",
+      "en": "I did my homework.",
+      "a": "audio/5c760639d68d8c.mp3",
+      "l": "audio/01a9ef5ece7e1d.mp3"
+     },
+     {
+      "fr": "C'était super !",
+      "en": "It was great!",
+      "a": "audio/34cfba0d7d391c.mp3",
+      "l": "audio/5b49e9c14a2c3d.mp3"
+     },
+     {
+      "fr": "C'était un peu ennuyeux.",
+      "en": "It was a bit boring.",
+      "a": "audio/044accbd541729.mp3",
+      "l": "audio/4eb2dc26cb2b06.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Mes loisirs",
      "en": "My hobbies"
     },
-    "note": {
-     "fr": "Des modèles : change les mots pour parler de toi !",
-     "en": "These are models: change the words to talk about yourself!"
-    },
-    "voix": "H",
-    "items": [
-     {
-      "fr": "J'adore dessiner.",
-      "en": "I love drawing.",
-      "a": "audio/4e5d3a4ab9d450.mp3",
-      "l": "audio/fbea5c4ff7cddf.mp3"
-     },
-     {
-      "fr": "Je dessine des personnages de manga.",
-      "en": "I draw manga characters.",
-      "a": "audio/af2374900d0ae9.mp3",
-      "l": "audio/700c6ac25cd35a.mp3"
-     },
-     {
-      "fr": "Je joue aux échecs sur mon téléphone.",
-      "en": "I play chess on my phone.",
-      "a": "audio/0c0de5b841561d.mp3",
-      "l": "audio/d3f14c3755d3f3.mp3"
-     },
-     {
-      "fr": "Je joue au foot avec mes amis.",
-      "en": "I play football with my friends.",
-      "a": "audio/ac90264b802298.mp3",
-      "l": "audio/af657f07f13e17.mp3"
-     },
-     {
-      "fr": "Je joue aux jeux vidéo le week-end.",
-      "en": "I play video games at the weekend.",
-      "a": "audio/965916855753a1.mp3",
-      "l": "audio/1f2a184c6683d6.mp3"
-     },
-     {
-      "fr": "Je regarde des animés tous les soirs.",
-      "en": "I watch anime every evening.",
-      "a": "audio/874300414643e5.mp3",
-      "l": "audio/47c1c084ffc535.mp3"
-     },
-     {
-      "fr": "Je lis des mangas.",
-      "en": "I read manga.",
-      "a": "audio/74b98df5c55c11.mp3",
-      "l": "audio/4048333a619916.mp3"
-     },
-     {
-      "fr": "Je fais du sport trois fois par semaine.",
-      "en": "I do sport three times a week.",
-      "a": "audio/bd50f0f17ffcfe.mp3",
-      "l": "audio/7c9cb8d664c948.mp3"
-     },
-     {
-      "fr": "Je n'aime pas beaucoup le basket.",
-      "en": "I don't really like basketball.",
-      "a": "audio/9ea884d5348e27.mp3",
-      "l": "audio/0d028123225e8e.mp3"
-     },
-     {
-      "fr": "Je préfère les échecs parce que c'est intelligent.",
-      "en": "I prefer chess because it's clever.",
-      "a": "audio/9635fe766675c8.mp3",
-      "l": "audio/57a3b34b77ccee.mp3"
-     }
-    ]
-   },
-   {
-    "titre": {
-     "fr": "Questions sur les passions",
-     "en": "Asking about hobbies"
-    },
     "voix": "F",
+    "colonnes": 2,
     "items": [
      {
-      "fr": "Tu aimes le sport ?",
-      "en": "Do you like sport?",
-      "a": "audio/25e40667b665f7.mp3",
-      "l": "audio/a71344e9320d22.mp3"
+      "fr": "jouer au foot",
+      "en": "to play football",
+      "a": "audio/7203ce54c303b8.mp3",
+      "l": "audio/52bad4f127ee5b.mp3"
      },
      {
-      "fr": "Tu joues aux échecs ?",
-      "en": "Do you play chess?",
-      "a": "audio/0138ed55206b7c.mp3",
-      "l": "audio/503fc4c5e98d23.mp3"
+      "fr": "jouer au basket",
+      "en": "to play basketball",
+      "a": "audio/9b6ceb03e46b89.mp3",
+      "l": "audio/73595d9ae5b5fc.mp3"
      },
      {
-      "fr": "Tu joues à quel jeu vidéo ?",
-      "en": "Which video game do you play?",
-      "a": "audio/f2eaaa579d08eb.mp3",
-      "l": "audio/e13a66cec852f3.mp3"
+      "fr": "jouer au ping-pong",
+      "en": "to play table tennis",
+      "a": "audio/375985849586a9.mp3",
+      "l": "audio/9b03736805d8b2.mp3"
      },
      {
-      "fr": "Tu dessines souvent ?",
-      "en": "Do you draw often?",
-      "a": "audio/fe79b787b87de6.mp3",
-      "l": "audio/9a96cda1863c8a.mp3"
+      "fr": "jouer aux échecs",
+      "en": "to play chess",
+      "a": "audio/e2395feba52d00.mp3",
+      "l": "audio/b5affeef81145b.mp3"
      },
      {
-      "fr": "Quel est ton manga préféré ?",
-      "en": "What's your favourite manga?",
-      "a": "audio/d77629f46e9efc.mp3",
-      "l": "audio/abcd20784b0ab0.mp3"
+      "fr": "jouer aux cartes",
+      "en": "to play cards",
+      "a": "audio/4608344df5aed3.mp3",
+      "l": "audio/74ace8a38db3d1.mp3"
      },
      {
-      "fr": "Tu préfères le foot ou le basket ?",
-      "en": "Do you prefer football or basketball?",
-      "a": "audio/0d2985bbbc274f.mp3",
-      "l": "audio/8829b67aa86c16.mp3"
+      "fr": "jouer aux jeux vidéo",
+      "en": "to play video games",
+      "a": "audio/e223c9e32881aa.mp3",
+      "l": "audio/a82066ba332720.mp3"
      },
      {
-      "fr": "Tu regardes des séries ?",
-      "en": "Do you watch series?",
-      "a": "audio/99376bd2146d55.mp3",
-      "l": "audio/2b0ac5e047d5b0.mp3"
+      "fr": "faire du vélo",
+      "en": "to ride a bike",
+      "a": "audio/a9a08db8e58e79.mp3",
+      "l": "audio/a2ba9be7d93b4a.mp3"
      },
      {
-      "fr": "Qu'est-ce que tu fais le samedi ?",
-      "en": "What do you do on Saturdays?",
-      "a": "audio/e466d1e6fd76c6.mp3",
-      "l": "audio/499fb72dd3f613.mp3"
+      "fr": "faire du skate",
+      "en": "to skateboard",
+      "a": "audio/fbda17af40e79a.mp3",
+      "l": "audio/225ba6131d6633.mp3"
+     },
+     {
+      "fr": "faire de la natation",
+      "en": "to swim (as a sport)",
+      "a": "audio/bce12e6d4af1c3.mp3",
+      "l": "audio/010ba5f43e3cc5.mp3"
+     },
+     {
+      "fr": "faire du dessin",
+      "en": "to do drawing",
+      "a": "audio/af3ca519677496.mp3",
+      "l": "audio/8f5f0841c3ab09.mp3"
+     },
+     {
+      "fr": "lire des mangas",
+      "en": "to read manga",
+      "a": "audio/5c013e184993f2.mp3",
+      "l": "audio/7a4a0e419a3726.mp3"
+     },
+     {
+      "fr": "regarder des animés",
+      "en": "to watch anime",
+      "a": "audio/580ceea7fb88c1.mp3",
+      "l": "audio/5b3e866ed58669.mp3"
+     },
+     {
+      "fr": "écouter de la musique",
+      "en": "to listen to music",
+      "a": "audio/bbf4509ffe9073.mp3",
+      "l": "audio/74297e39c5fb98.mp3"
+     },
+     {
+      "fr": "cuisiner",
+      "en": "to cook",
+      "a": "audio/5eb14cb35eac26.mp3",
+      "l": "audio/f4d529164c54ad.mp3"
      }
     ]
    },
    {
     "titre": {
-     "fr": "Le verbe jouer",
-     "en": "To play"
+     "fr": "Jouer et faire",
+     "en": "To play and to do"
     },
     "note": {
-     "fr": "Je joue, tu joues, il joue, ils jouent : c'est le même son ! Les verbes en -er marchent tous comme ça : aimer, adorer, dessiner, regarder, écouter.",
-     "en": "Je joue, tu joues, il joue, ils jouent all sound the same! All -er verbs work like this: aimer, adorer, dessiner, regarder, écouter."
+     "fr": "Jouer : je joue, tu joues, il joue, ils jouent, c'est le même son ! Faire est irrégulier : apprends-le par cœur.",
+     "en": "Jouer: je joue, tu joues, il joue, ils jouent all sound the same! Faire is irregular: learn it by heart."
     },
     "voix": "H",
     "colonnes": 2,
     "items": [
      {
-      "fr": "je joue",
-      "en": "I play",
-      "a": "audio/24a79106936921.mp3",
-      "l": "audio/25603bbf6e9127.mp3"
+      "fr": "je joue · je fais",
+      "dire": "je joue, je fais",
+      "en": "I play · I do",
+      "a": "audio/017d681f17f2c8.mp3",
+      "l": "audio/075d9e896c3de4.mp3"
      },
      {
-      "fr": "tu joues",
-      "en": "you play (one friend)",
-      "a": "audio/40e485e3e37b0b.mp3",
-      "l": "audio/cc3f25220832c1.mp3"
+      "fr": "tu joues · tu fais",
+      "dire": "tu joues, tu fais",
+      "en": "you play · you do",
+      "a": "audio/c59fb20d45988d.mp3",
+      "l": "audio/685918ea874bbc.mp3"
      },
      {
-      "fr": "il joue · elle joue",
-      "dire": "il joue, elle joue",
-      "en": "he plays · she plays",
-      "a": "audio/c3990a4d30c9ae.mp3",
-      "l": "audio/890a80278dcaa3.mp3"
+      "fr": "il joue · il fait",
+      "dire": "il joue, il fait",
+      "en": "he plays · he does",
+      "a": "audio/0191b55d7d50e5.mp3",
+      "l": "audio/2dea7239fe10ea.mp3"
      },
      {
-      "fr": "nous jouons",
-      "en": "we play",
-      "a": "audio/45eb23d110094e.mp3",
-      "l": "audio/bad68a33d09a49.mp3"
+      "fr": "nous jouons · nous faisons",
+      "dire": "nous jouons, nous faisons",
+      "en": "we play · we do",
+      "a": "audio/a6723d6b93b4b2.mp3",
+      "l": "audio/ca7190b455ac65.mp3"
      },
      {
-      "fr": "vous jouez",
-      "en": "you play (several people, or polite)",
-      "a": "audio/2df128d7db6e30.mp3",
-      "l": "audio/030524da945e61.mp3"
+      "fr": "vous jouez · vous faites",
+      "dire": "vous jouez, vous faites",
+      "en": "you play · you do",
+      "a": "audio/e4f6c1295df2d7.mp3",
+      "l": "audio/881f8362336b06.mp3"
      },
      {
-      "fr": "ils jouent · elles jouent",
-      "dire": "ils jouent, elles jouent",
-      "en": "they play",
-      "a": "audio/b444f3fd9a9f3d.mp3",
-      "l": "audio/d2031da62d6157.mp3"
+      "fr": "ils jouent · ils font",
+      "dire": "ils jouent, ils font",
+      "en": "they play · they do",
+      "a": "audio/bfa81e89d25195.mp3",
+      "l": "audio/6d4fc1cb5247b6.mp3"
      }
     ]
    },
    {
     "titre": {
-     "fr": "Souvent ou jamais ?",
-     "en": "How often?"
+     "fr": "Explique ton jeu",
+     "en": "Explain your game"
     },
-    "voix": "F",
-    "colonnes": 2,
+    "voix": "H",
     "items": [
      {
-      "fr": "tous les jours",
-      "en": "every day",
-      "a": "audio/9184e99b2db9df.mp3",
-      "l": "audio/c3b0f3a6d0ea4b.mp3"
+      "fr": "C'est un jeu d'aventure.",
+      "en": "It's an adventure game.",
+      "a": "audio/f4765e9336cb2b.mp3",
+      "l": "audio/519affbc546557.mp3"
      },
      {
-      "fr": "souvent",
-      "en": "often",
-      "a": "audio/b9dcb8b306de41.mp3",
-      "l": "audio/e2076b5d80af24.mp3"
+      "fr": "On joue seul ou avec des amis.",
+      "en": "You play alone or with friends.",
+      "a": "audio/8394ef0c5a9661.mp3",
+      "l": "audio/f17725b8fa8bd6.mp3"
      },
      {
-      "fr": "parfois",
-      "en": "sometimes",
-      "a": "audio/967b31a704a36e.mp3",
-      "l": "audio/a1cf90577c76bf.mp3"
+      "fr": "Dans ce jeu, je suis un chevalier.",
+      "en": "In this game, I'm a knight.",
+      "a": "audio/a132ce72020a5b.mp3",
+      "l": "audio/7df0e98cbf927c.mp3"
      },
      {
-      "fr": "le week-end",
-      "en": "at the weekend",
-      "a": "audio/a61ff7604bd2bc.mp3",
-      "l": "audio/2f2a1ea41219c2.mp3"
+      "fr": "Mon personnage a une épée et des pouvoirs.",
+      "en": "My character has a sword and powers.",
+      "a": "audio/5cf5c6ef8dd2c5.mp3",
+      "l": "audio/7c829f2cf25bbf.mp3"
      },
      {
-      "fr": "ne… jamais",
-      "dire": "je ne joue jamais",
-      "en": "never",
-      "a": "audio/e2d61b59dba197.mp3",
-      "l": "audio/fbb97cb9290f20.mp3"
+      "fr": "Il faut trouver des trésors.",
+      "en": "You have to find treasures.",
+      "a": "audio/19b6d893f3fa34.mp3",
+      "l": "audio/31b31b97702b46.mp3"
      },
      {
-      "fr": "avec mes amis",
-      "en": "with my friends",
-      "a": "audio/12e23406a61cf8.mp3",
-      "l": "audio/9fefa2b522324d.mp3"
+      "fr": "Il faut battre les monstres.",
+      "en": "You have to beat the monsters.",
+      "a": "audio/8f8121fba71b7c.mp3",
+      "l": "audio/6683225e83c95d.mp3"
+     },
+     {
+      "fr": "On gagne quand on arrive au château.",
+      "en": "You win when you reach the castle.",
+      "a": "audio/46f34b4d25608a.mp3",
+      "l": "audio/549b60955b5937.mp3"
+     },
+     {
+      "fr": "On perd quand on n'a plus de vies.",
+      "en": "You lose when you have no lives left.",
+      "a": "audio/d2c6c2d81bbafa.mp3",
+      "l": "audio/fedb0418e195ee.mp3"
+     },
+     {
+      "fr": "C'est difficile, mais c'est génial !",
+      "en": "It's hard, but it's awesome!",
+      "a": "audio/1c9294e30d3a3e.mp3",
+      "l": "audio/d7dfe0c5c61739.mp3"
+     },
+     {
+      "fr": "Je joue depuis deux ans.",
+      "en": "I've been playing for two years.",
+      "a": "audio/9bddc3255d3525.mp3",
+      "l": "audio/0e7710d000be82.mp3"
      }
     ]
    },
@@ -866,6 +921,401 @@ window.SEANCES = [
       "en": "Checkmate!",
       "a": "audio/ad84ccd05b1489.mp3",
       "l": "audio/8e4550d5510b02.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Pendant la partie",
+     "en": "During the game"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "Le roi avance d'une case.",
+      "en": "The king moves one square.",
+      "a": "audio/0e5bec1c8a0a1d.mp3",
+      "l": "audio/6bff32496ff0af.mp3"
+     },
+     {
+      "fr": "La tour va tout droit.",
+      "en": "The rook goes straight.",
+      "a": "audio/ba3e43ebb2d9b5.mp3",
+      "l": "audio/48d2f78dd5753d.mp3"
+     },
+     {
+      "fr": "Le fou va en diagonale.",
+      "en": "The bishop goes diagonally.",
+      "a": "audio/f30a60de386505.mp3",
+      "l": "audio/d44e5e3beaa464.mp3"
+     },
+     {
+      "fr": "La dame va partout.",
+      "en": "The queen goes everywhere.",
+      "a": "audio/4b6c7d46e36cee.mp3",
+      "l": "audio/7d2432c978e1cb.mp3"
+     },
+     {
+      "fr": "Le cavalier saute en L.",
+      "en": "The knight jumps in an L.",
+      "a": "audio/f49c2fb44b9ce3.mp3",
+      "l": "audio/1ef9fc7abe0065.mp3"
+     },
+     {
+      "fr": "Le pion avance tout droit, mais il prend en diagonale.",
+      "en": "The pawn moves straight, but it takes diagonally.",
+      "a": "audio/0d4eeabe527bf2.mp3",
+      "l": "audio/4523001ff6c1e6.mp3"
+     },
+     {
+      "fr": "C'est à toi !",
+      "en": "It's your turn!",
+      "a": "audio/99bbf24ae9270d.mp3",
+      "l": "audio/5285055dec83a7.mp3"
+     },
+     {
+      "fr": "Je prends ton cavalier.",
+      "en": "I'm taking your knight.",
+      "a": "audio/3f090927235816.mp3",
+      "l": "audio/7c9cdcab5ce39d.mp3"
+     },
+     {
+      "fr": "Bien joué !",
+      "en": "Well played!",
+      "a": "audio/619dc254f210ab.mp3",
+      "l": "audio/ad4640cb43daf4.mp3"
+     },
+     {
+      "fr": "On fait une revanche ?",
+      "en": "Shall we have a rematch?",
+      "a": "audio/e75163246169bd.mp3",
+      "l": "audio/dc885228089a8d.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Il est… elle est…",
+     "en": "He is… she is…"
+    },
+    "note": {
+     "fr": "Au féminin, on ajoute souvent un -e, et on entend la consonne : petit → petite.",
+     "en": "For a girl, you often add -e, and you hear the consonant: petit → petite."
+    },
+    "voix": "F",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "il est grand · elle est grande",
+      "dire": "il est grand, elle est grande",
+      "en": "tall",
+      "a": "audio/79cf47ed585b1f.mp3",
+      "l": "audio/74e59047a34d8e.mp3"
+     },
+     {
+      "fr": "il est petit · elle est petite",
+      "dire": "il est petit, elle est petite",
+      "en": "short, small",
+      "a": "audio/0b387c8882d888.mp3",
+      "l": "audio/148bf24af71fee.mp3"
+     },
+     {
+      "fr": "il est fort · elle est forte",
+      "dire": "il est fort, elle est forte",
+      "en": "strong",
+      "a": "audio/cde0a159cffc67.mp3",
+      "l": "audio/1aa09df6834af2.mp3"
+     },
+     {
+      "fr": "il est gentil · elle est gentille",
+      "dire": "il est gentil, elle est gentille",
+      "en": "kind",
+      "a": "audio/eabbd0ca7868cb.mp3",
+      "l": "audio/7e7b22111ce9f7.mp3"
+     },
+     {
+      "fr": "il est méchant · elle est méchante",
+      "dire": "il est méchant, elle est méchante",
+      "en": "mean, evil",
+      "a": "audio/43322d634ac030.mp3",
+      "l": "audio/2ea56102baaaa0.mp3"
+     },
+     {
+      "fr": "il est intelligent · elle est intelligente",
+      "dire": "il est intelligent, elle est intelligente",
+      "en": "clever",
+      "a": "audio/f1030bf7e40694.mp3",
+      "l": "audio/86dd192f3ae62d.mp3"
+     },
+     {
+      "fr": "il est courageux · elle est courageuse",
+      "dire": "il est courageux, elle est courageuse",
+      "en": "brave",
+      "a": "audio/7f22f025d81424.mp3",
+      "l": "audio/c49c3d7b4aaeec.mp3"
+     },
+     {
+      "fr": "il est vieux · elle est vieille",
+      "dire": "il est vieux, elle est vieille",
+      "en": "old",
+      "a": "audio/c6a5d42cfa3ded.mp3",
+      "l": "audio/48f654cc645104.mp3"
+     },
+     {
+      "fr": "il est drôle · elle est drôle",
+      "dire": "il est drôle, elle est drôle",
+      "en": "funny",
+      "a": "audio/578ec406b11da6.mp3",
+      "l": "audio/b2d83cf4ec9c18.mp3"
+     },
+     {
+      "fr": "il est timide · elle est timide",
+      "dire": "il est timide, elle est timide",
+      "en": "shy",
+      "a": "audio/0797a619fc9fee.mp3",
+      "l": "audio/80ff2afa0e8b9d.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Il a… il porte…",
+     "en": "He has… he wears…"
+    },
+    "voix": "F",
+    "colonnes": 2,
+    "items": [
+     {
+      "fr": "les cheveux courts",
+      "en": "short hair",
+      "a": "audio/28bd822475b53f.mp3",
+      "l": "audio/905ff8f9b987f7.mp3"
+     },
+     {
+      "fr": "les cheveux longs",
+      "en": "long hair",
+      "a": "audio/3a9237bf66ca1f.mp3",
+      "l": "audio/c4f8fbda4e95bf.mp3"
+     },
+     {
+      "fr": "les cheveux noirs",
+      "en": "black hair",
+      "a": "audio/effeace2b70445.mp3",
+      "l": "audio/a48af5fec7680a.mp3"
+     },
+     {
+      "fr": "les cheveux blonds",
+      "en": "blond hair",
+      "a": "audio/7c2e2807c66f37.mp3",
+      "l": "audio/89157e52c2df07.mp3"
+     },
+     {
+      "fr": "les cheveux roux",
+      "en": "red hair",
+      "a": "audio/dfa5b943e9afd8.mp3",
+      "l": "audio/dc5b0534617027.mp3"
+     },
+     {
+      "fr": "les cheveux gris",
+      "en": "grey hair",
+      "a": "audio/ae31696a8f7d4c.mp3",
+      "l": "audio/86893f63c7994a.mp3"
+     },
+     {
+      "fr": "les yeux bleus",
+      "en": "blue eyes",
+      "a": "audio/2dd24143b17ae2.mp3",
+      "l": "audio/5895da88aaf606.mp3"
+     },
+     {
+      "fr": "les yeux verts",
+      "en": "green eyes",
+      "a": "audio/9451f596b0a4d3.mp3",
+      "l": "audio/87278e578d67fd.mp3"
+     },
+     {
+      "fr": "les yeux marron",
+      "en": "brown eyes",
+      "a": "audio/b903aa0e6195e1.mp3",
+      "l": "audio/ca00969283d84f.mp3"
+     },
+     {
+      "fr": "une barbe",
+      "en": "a beard",
+      "a": "audio/284f2088402258.mp3",
+      "l": "audio/d7a6642372b1ed.mp3"
+     },
+     {
+      "fr": "une moustache",
+      "en": "a moustache",
+      "a": "audio/0a8089410f3c45.mp3",
+      "l": "audio/6d6a40ce8290c5.mp3"
+     },
+     {
+      "fr": "des lunettes",
+      "en": "glasses",
+      "a": "audio/66f0193acda34a.mp3",
+      "l": "audio/b43c5749239cdf.mp3"
+     },
+     {
+      "fr": "des boucles d'oreilles",
+      "en": "earrings",
+      "a": "audio/239ba078a8c7a2.mp3",
+      "l": "audio/8a605d5fae4f88.mp3"
+     },
+     {
+      "fr": "un chapeau",
+      "en": "a hat",
+      "a": "audio/252a35d1914830.mp3",
+      "l": "audio/872f2a385bdef8.mp3"
+     },
+     {
+      "fr": "une casquette",
+      "en": "a cap",
+      "a": "audio/9e778a01d5f5da.mp3",
+      "l": "audio/f134e774fd46e5.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Décrire un personnage",
+     "en": "Describing a character"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Il a les cheveux roux et une barbe.",
+      "en": "He has red hair and a beard.",
+      "a": "audio/84c3e1fed2a09f.mp3",
+      "l": "audio/2b2687b9ffd96c.mp3"
+     },
+     {
+      "fr": "Elle a les cheveux longs et blonds.",
+      "en": "She has long blond hair.",
+      "a": "audio/b0af6811ec919c.mp3",
+      "l": "audio/7af85862013094.mp3"
+     },
+     {
+      "fr": "Il porte une casquette bleue.",
+      "en": "He's wearing a blue cap.",
+      "a": "audio/f2267f148acc8d.mp3",
+      "l": "audio/bfd5b92c3cfb63.mp3"
+     },
+     {
+      "fr": "Elle porte des lunettes.",
+      "en": "She wears glasses.",
+      "a": "audio/3c8f9f09e9ca42.mp3",
+      "l": "audio/80dc4fcf7c2f99.mp3"
+     },
+     {
+      "fr": "Il n'a pas de cheveux, mais il a une moustache.",
+      "en": "He has no hair, but he has a moustache.",
+      "a": "audio/2d345a17b6f365.mp3",
+      "l": "audio/fbb97b448bbf9d.mp3"
+     },
+     {
+      "fr": "Elle a les yeux verts.",
+      "en": "She has green eyes.",
+      "a": "audio/5b46eadb300642.mp3",
+      "l": "audio/35c2fbffd25d22.mp3"
+     },
+     {
+      "fr": "Il est petit, mais il est très fort.",
+      "en": "He's small, but he's very strong.",
+      "a": "audio/9dfcddf4452b55.mp3",
+      "l": "audio/66fbb96ca66471.mp3"
+     },
+     {
+      "fr": "Elle est gentille et courageuse.",
+      "en": "She's kind and brave.",
+      "a": "audio/dbdf5c0903df83.mp3",
+      "l": "audio/6b58b4d4ee3d29.mp3"
+     },
+     {
+      "fr": "Il a les cheveux noirs et hérissés.",
+      "en": "He has spiky black hair.",
+      "a": "audio/dde196a79e96f4.mp3",
+      "l": "audio/c43b572092a30e.mp3"
+     },
+     {
+      "fr": "Son pouvoir, c'est voler.",
+      "en": "His power is flying.",
+      "a": "audio/83dd31b6d98382.mp3",
+      "l": "audio/ccda23cafaf092.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Qui est-ce ?",
+     "en": "Guess who?"
+    },
+    "note": {
+     "fr": "Réponds toujours par une phrase complète : « Non, il n'a pas de barbe. »",
+     "en": "Always answer with a full sentence: “Non, il n'a pas de barbe.”"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "C'est un homme ou une femme ?",
+      "en": "Is it a man or a woman?",
+      "a": "audio/05487514e5136c.mp3",
+      "l": "audio/405682909bc863.mp3"
+     },
+     {
+      "fr": "Il a les cheveux longs ?",
+      "en": "Does he have long hair?",
+      "a": "audio/8f6717d002e050.mp3",
+      "l": "audio/60e4cd65818811.mp3"
+     },
+     {
+      "fr": "Elle a les yeux bleus ?",
+      "en": "Does she have blue eyes?",
+      "a": "audio/a11dd9d7b00520.mp3",
+      "l": "audio/959cf17b107a55.mp3"
+     },
+     {
+      "fr": "Il porte des lunettes ?",
+      "en": "Does he wear glasses?",
+      "a": "audio/1fba2674832a0e.mp3",
+      "l": "audio/5e8b7eb7bcc843.mp3"
+     },
+     {
+      "fr": "Oui, il a une barbe.",
+      "en": "Yes, he has a beard.",
+      "a": "audio/d99ed5036dc50a.mp3",
+      "l": "audio/647a8bdfa6c84c.mp3"
+     },
+     {
+      "fr": "Non, il n'a pas de barbe.",
+      "en": "No, he doesn't have a beard.",
+      "a": "audio/0c4717da04787b.mp3",
+      "l": "audio/20e7acb72ec2ed.mp3"
+     },
+     {
+      "fr": "Non, elle ne porte pas de chapeau.",
+      "en": "No, she isn't wearing a hat.",
+      "a": "audio/73f73e1d625b18.mp3",
+      "l": "audio/976f98d25583e4.mp3"
+     },
+     {
+      "fr": "C'est un personnage de manga ?",
+      "en": "Is it a manga character?",
+      "a": "audio/2745ec06af443d.mp3",
+      "l": "audio/4fa6aaf7bd98fe.mp3"
+     },
+     {
+      "fr": "Il existe vraiment ?",
+      "en": "Is he a real person?",
+      "a": "audio/05608723a3d365.mp3",
+      "l": "audio/1190794b847933.mp3"
+     },
+     {
+      "fr": "C'est Léo ? Bravo, tu as gagné !",
+      "en": "Is it Léo? Well done, you win!",
+      "a": "audio/83e476d336938b.mp3",
+      "l": "audio/9cab9c5e33e02a.mp3"
      }
     ]
    },
@@ -961,10 +1411,10 @@ window.SEANCES = [
      "fr": "joue, joues, jouent : le -e, le -es et le -ent ne se prononcent pas.",
      "en": "joue, joues, jouent: the -e, -es and -ent endings are silent."
     },
-    "fr": "Je joue, tu joues, ils jouent : c'est pareil !",
-    "en": "I play, you play, they play: it's the same!",
-    "a": "audio/c13d91af6be428.mp3",
-    "l": "audio/10f435d3c0a221.mp3"
+    "fr": "Il joue, ils jouent : on entend la même chose.",
+    "en": "He plays, they play: it sounds the same.",
+    "a": "audio/a922469a483ef5.mp3",
+    "l": "audio/82877169f398c4.mp3"
    },
    {
     "son": "j / ch",
@@ -978,15 +1428,15 @@ window.SEANCES = [
     "l": "audio/a08f10d2e07f0f.mp3"
    },
    {
-    "son": "ou",
+    "son": "u / ou",
     "conseil": {
-     "fr": "« foot » se dit [fout] en français.",
-     "en": "In French, “foot” rhymes with “boot”: [fut]."
+     "fr": "u : les lèvres en avant, comme pour siffler, et on dit « i ». ou : comme « boot ».",
+     "en": "u: round your lips as if to whistle and say “ee”. ou: like “boot”."
     },
-    "fr": "Tu joues au foot tous les jours ?",
-    "en": "Do you play football every day?",
-    "a": "audio/045f558c3ef522.mp3",
-    "l": "audio/5b9888456ccc65.mp3"
+    "fr": "Tu as les cheveux roux ?",
+    "en": "Do you have red hair?",
+    "a": "audio/dc9b13adef55ae.mp3",
+    "l": "audio/bc118fba1f0338.mp3"
    },
    {
     "son": "on / an / in",
@@ -998,6 +1448,17 @@ window.SEANCES = [
     "en": "My cousin draws a big dragon.",
     "a": "audio/f534127d3751e4.mp3",
     "l": "audio/79aefc09483424.mp3"
+   },
+   {
+    "son": "masculin / féminin",
+    "conseil": {
+     "fr": "Au masculin, la consonne finale est muette ; au féminin, on l'entend.",
+     "en": "In the masculine the final consonant is silent; in the feminine you hear it."
+    },
+    "fr": "Il est petit, elle est petite.",
+    "en": "He is small, she is small.",
+    "a": "audio/d27577a54107c1.mp3",
+    "l": "audio/8ee313fa6c9e0c.mp3"
    }
   ],
   "defis": [
@@ -1014,24 +1475,24 @@ window.SEANCES = [
      "fr": "Cette semaine",
      "en": "This week"
     },
-    "fr": "Montre ta carte de joueur à ta mère et présente-la en français.",
-    "en": "Show your player card to your mum and present it in French."
+    "fr": "Crée ton héros : dessine-le et remplis sa carte. Tu le présentes samedi prochain.",
+    "en": "Create your hero: draw them and fill in their card. You'll present them next Saturday."
    },
    {
     "pour": {
      "fr": "Cette semaine",
      "en": "This week"
     },
-    "fr": "Envoie-moi un vocal de 30 secondes : tes trois passions, et pourquoi.",
-    "en": "Send me a 30-second voice message: your three hobbies, and why."
+    "fr": "Envoie-moi un vocal de 30 secondes : explique ton jeu préféré.",
+    "en": "Send me a 30-second voice message: explain your favourite game."
    },
    {
     "pour": {
      "fr": "Bonus",
      "en": "Bonus"
     },
-    "fr": "Joue une partie d'échecs et dis les pièces en français.",
-    "en": "Play a game of chess and say the pieces in French."
+    "fr": "Joue à « Qui est-ce ? » avec ta mère, en français.",
+    "en": "Play “Guess who?” with your mum, in French."
    }
   ]
  }
